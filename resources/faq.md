@@ -120,11 +120,9 @@ $LITVM is the governance and utility token of the LitVM ecosystem. It provides:
 
 <summary>How can I get $LITVM?</summary>
 
-$LITVM will be available after the Token Generation Event (TGE). Ways to participate:
+$LITVM will become available following its Token Generation Event (TGE). Details regarding token availability, distribution, and eligibility will be communicated through official LitVM channels.
 
-* Follow [@LitecoinVM](https://twitter.com/LitecoinVM) for early access programs
-* Participate in testnet activities
-* Join community campaigns
+Community members are encouraged to participate in testnet activities and ecosystem campaigns, but participation does not automatically qualify users for $LITVM token rewards or allocations unless explicitly stated in an official campaign announcement.
 
 </details>
 
