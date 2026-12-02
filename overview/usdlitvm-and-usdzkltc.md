@@ -129,9 +129,9 @@ Refer to [Network Status](../resources/network-status.md) and official announcem
 
 ### How to Participate
 
-* **Early Access**: Follow [@LitecoinVM](https://twitter.com/LitecoinVM) for testnet access updates
-* **Community Campaigns**: Participate in initiatives and earn rewards
-* **Litecoin Holders**: Existing LTC holders will be prioritized
+* **Early Access**: Follow [@LitecoinVM](https://twitter.com/LitecoinVM) for official updates on testnet activities and ecosystem opportunities.
+* **Community Campaigns**: Participate in community initiatives and campaigns. Any associated rewards, eligibility requirements, and distribution details will be specified in the relevant campaign announcements.
+* **Token Distribution**: Details regarding $LITVM token distribution and eligibility will be announced through official LitVM channels. Participation in ecosystem activities does not guarantee a $LITVM allocation.
 
 ***
 
